@@ -8,21 +8,21 @@ En muchos barrios existe la costumbre de compartir herramientas entre vecinos pa
 
 Cree un sistema de gestion de herramientas el cual registra cada vez que alguna persona del area hace las siguientes acciones:
 
- * Prestamos de herramientas
+ * Prestamos de herramientas ✅
 
-* Dias a devolver la herramienta
+* Dias a devolver la herramienta ✅
 
-* Solicitud de prestamos
+* Solicitud de prestamos ✅
 
-* Prestamos pendientes
+* Prestamos pendientes ✅
 
 Algunas funciones las tiene solamente el administrador de este sistema, el cual es el encargado de:
 
- * Aceptar las solicitudes de prestamos
+ * Aceptar las solicitudes de prestamos ✅
   
-* Hacer observaciones
+* Hacer observaciones ✅
   
- * Gestionar las devoluciones de las herramientas. 
+ * Gestionar las devoluciones de las herramientas. ✅
 
 ## DETALLES PRINCIPALES 🔍️
 * Despues de aplicar alguna funcion del sistema, quedara presente un registro de las cosas que se hicieron en un archivo JSON
@@ -50,3 +50,13 @@ src/main.py/python
 ```
 
 ---
+
+
+## PENDIENTES Y MEJORAS FUTURAS 🚧🚧
+* Agregar sistema de logs de devoluciones
+* Archivos JSON de devoluciones
+
+## CONTACTO 🌐
+EMAIL: Tomas.zorro28@hotmail.com
+
+Numero TLF: + 57 3209637909
